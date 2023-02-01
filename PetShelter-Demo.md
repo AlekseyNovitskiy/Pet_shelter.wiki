@@ -26,7 +26,7 @@ Welcome to the Pet_shelter wiki!
 **/menu3**
 + Отчет о питомце
 
-**/menu3**
+**/menu4**
 + позвать волонтера
 
 
